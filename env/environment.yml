@@ -1,0 +1,19 @@
+name: gwas
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - plink
+  - pip
+
+  - pip:
+      - tqdm
+
